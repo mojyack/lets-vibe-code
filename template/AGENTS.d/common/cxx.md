@@ -27,5 +27,10 @@ if(!may_null) {
 // good
 unwrap(ptr, get_ptr(), "null pointer");
 ```
+- put a trailing comma after the last enumerator of an enum
+```
+enum class Bad { a, b };
+enum class Good { a, b, };
+```
 - source includes are relative to the including file (no include_directories)
 - apply clang-format before committing
